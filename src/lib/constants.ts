@@ -1,10 +1,15 @@
-import type { CountryCode, PaymentMethod } from '#/types'
+import type { CountryCode, PaymentMethod, WalletAsset } from '#/types'
 import {
   ArrowRightLeft,
   Banknote,
+  Bitcoin,
   BitcoinIcon,
+  CircleDollarSign,
+  Coins,
   CreditCard,
+  Gem,
   Phone,
+  Sparkles,
 } from 'lucide-react'
 
 export const MINIMUM_PAYOUT_AMOUNT = 1000
@@ -105,41 +110,59 @@ export const PAYMENT_CHANNELS = {
 
 export const CRYPTO_CURRENCIES = ['USDT', 'BTC', 'ETH'] as const
 
-// export const walletAssets: WalletAsset[] = [
-//   {
-//     id: 'bitcoin',
-//     Icon: Bitcoin,
-//     name: 'Bitcoin',
-//     symbol: 'BTC',
-//   },
-//   {
-//     id: 'tether',
-//     Icon: Tether,
-//     name: 'Tether',
-//     symbol: 'USDT',
-//   },
-//   {
-//     id: 'quidax-token',
-//     Icon: Quidax,
-//     name: 'Quidax Token',
-//     symbol: 'QDX',
-//   },
-//   {
-//     id: 'ethereum',
-//     Icon: Ethereum,
-//     name: 'Ethereum',
-//     symbol: 'ETH',
-//   },
-//   {
-//     id: 'litecoin',
-//     Icon: Litecoin,
-//     name: 'Litecoin',
-//     symbol: 'LTC',
-//   },
-//   {
-//     id: 'usd-coin',
-//     Icon: DollarCoin,
-//     name: 'USD Coin',
-//     symbol: 'USDC',
-//   },
-// ]
+export const walletAssets: WalletAsset[] = [
+  {
+    id: 'bitcoin',
+    Icon: Bitcoin,
+    name: 'Bitcoin',
+    slug: 'bitcoin',
+    blockchain: 'Bitcoin',
+    standard: 'native',
+    symbol: 'BTC',
+  },
+  {
+    id: 'tether',
+    Icon: Coins,
+    name: 'Tether',
+    slug: 'tether',
+    blockchain: 'Ethereum',
+    standard: 'ERC-20',
+    symbol: 'USDT',
+  },
+  {
+    id: 'quidax-token',
+    Icon: Sparkles,
+    name: 'Quidax Token',
+    slug: 'quidax-token',
+    blockchain: 'Ethereum',
+    standard: 'ERC-20',
+    symbol: 'QDX',
+  },
+  {
+    id: 'ethereum',
+    Icon: Gem,
+    name: 'Ethereum',
+    slug: 'ethereum',
+    blockchain: 'Ethereum',
+    standard: 'native',
+    symbol: 'ETH',
+  },
+  {
+    id: 'litecoin',
+    Icon: BitcoinIcon,
+    name: 'Litecoin',
+    slug: 'litecoin',
+    blockchain: 'Litecoin',
+    standard: 'native',
+    symbol: 'LTC',
+  },
+  {
+    id: 'usd-coin',
+    Icon: CircleDollarSign,
+    name: 'USD Coin',
+    slug: 'usd-coin',
+    blockchain: 'Ethereum',
+    standard: 'ERC-20',
+    symbol: 'USDC',
+  },
+]

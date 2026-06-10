@@ -1,3 +1,4 @@
+import type { LucideIcon } from 'lucide-react'
 import type {
   PAYMENT_CHANNELS,
   CURRENCIES,
@@ -182,9 +183,6 @@ export type CountryCode = {
   code: string
 }
 
-export type WalletAsset = {
-  id: string
-  Icon: any
-  name: string
-  symbol: string
+export type WalletAsset = ICrypto & {
+  Icon: LucideIcon
 }

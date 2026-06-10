@@ -1,8 +1,9 @@
 'use client'
 
-import { getCheckoutDashboardInfo } from '@/lib/api'
-import { formatCurrency } from '@/lib/utils'
+import { getCheckoutDashboardInfo } from '#/lib/api'
+import { formatCurrency } from '#/lib/utils'
 import { useQuery } from '@tanstack/react-query'
+import CheckoutForm from './forms/checkout-form'
 
 interface CheckoutModalProps {
   reference: string
